@@ -1,7 +1,7 @@
 <div align="center">
 
 # Mohammed Abo Alrejal
-### محمد أبو الرجال
+### محمد ابوالرجال
 
 **Computer Science · Cybersecurity & Artificial Intelligence**
 
